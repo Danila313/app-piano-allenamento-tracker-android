@@ -163,7 +163,7 @@
    "giorno": "Venerdì",
    "nome": "Schiena + core",
    "durata": "60-75 min",
-   "indicazioni": "Settimane 1-4: negative + lat pulldown. Settimane 5-7: trazioni assistite.",
+   "indicazioni": "Settimane 1-4: negative + lat pulldown. Settimane 5-8: trazioni assistite.",
    "schede": [
     {
      "nome": "Settimane 1-4",
@@ -261,7 +261,7 @@
      ]
     },
     {
-     "nome": "Settimane 5-7",
+     "nome": "Settimane 5-8",
      "da": 5,
      "a": 8,
      "esercizi": [
@@ -393,22 +393,11 @@
   {
    "nome": "Consolidamento",
    "da": 5,
-   "a": 7,
+   "a": 8,
    "obiettivo": "Continua la doppia progressione; valuta recupero e prestazioni.",
    "trazioni": "Passa alle trazioni assistite 3 × 4-8 se controllate; altrimenti continua la progressione precedente.",
    "intervalli": "4 × 4 min forte / 3 min facile, solo se appropriato; non obbligatorio.",
    "indicazioni": "Gli intervalli sostituiscono la Zone 2 quella settimana; evita di aggiungerli se le gambe sono affaticate."
-  },
-  {
-   "nome": "Deload",
-   "da": 8,
-   "a": 8,
-   "obiettivo": "Circa metà delle serie; RIR 3-4; nessun cedimento.",
-   "trazioni": "Tecnica leggera, niente prove massimali.",
-   "intervalli": "Niente intervalli intensi.",
-   "indicazioni": "Riprendi il ciclo valutando carichi, recupero e progressi.",
-   "scarico": true,
-   "rir": "3-4"
   }
  ],
  "note": [
@@ -419,10 +408,6 @@
   {
    "titolo": "Progressione",
    "testo": "Doppia progressione. Raggiungi il limite alto in tutte le serie con RIR previsto. Poi aumenta il minimo carico disponibile. Se perdi tecnica o scendi sotto il RIR target, mantieni/riduci il carico."
-  },
-  {
-   "titolo": "Settimana 8",
-   "testo": "Deload. Circa metà delle serie. RIR 3-4. Carico invariato o leggermente ridotto. Niente intervalli intensi; sedute facili, nessun cedimento."
   },
   {
    "titolo": "Cedimento",
