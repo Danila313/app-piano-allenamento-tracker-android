@@ -1,0 +1,436 @@
+{
+ "id": "2027-8-settimane",
+ "nome": "Programma 2027",
+ "settimane": 8,
+ "obiettivi": "Glutei più voluminosi e rotondi, schiena allenata e armoniosa, core forte. Allenamento a casa.",
+ "giorni": [
+  {
+   "id": "lun",
+   "giorno": "Lunedì",
+   "nome": "Glutei A + core",
+   "durata": "60-75 min",
+   "indicazioni": "Seduta principale: hip thrust, Bulgarian, RDL.",
+   "schede": [
+    {
+     "da": 1,
+     "a": 8,
+     "esercizi": [
+      {
+       "id": "hip-thrust",
+       "nome": "Hip thrust bilanciere",
+       "serie": 3,
+       "reps": "6-10",
+       "rir": "1-2",
+       "recupero": "2-3 min",
+       "riferimento": "56,5 kg attuali: calibrare per 1-2 RIR",
+       "tecnica": "Pausa breve in alto; bacino neutro, niente iperestensione lombare.",
+       "carico": "kg"
+      },
+      {
+       "id": "bulgarian",
+       "nome": "Bulgarian split squat",
+       "serie": 3,
+       "reps": "8-10/gamba",
+       "rir": "1-2",
+       "recupero": "2 min",
+       "riferimento": "15,6 kg attuali: calibrare per 1-2 RIR",
+       "tecnica": "Passo che consenta buona profondità; busto leggermente inclinato, controllo.",
+       "carico": "kg"
+      },
+      {
+       "id": "rdl",
+       "nome": "Romanian deadlift",
+       "serie": 3,
+       "reps": "8-12",
+       "rir": "1-2",
+       "recupero": "2 min",
+       "riferimento": "46,5 kg attuali: calibrare per 1-2 RIR",
+       "tecnica": "Anche indietro, bilanciere vicino alle gambe, schiena neutra.",
+       "carico": "kg"
+      },
+      {
+       "id": "abduzioni",
+       "nome": "Abduzioni laterali sdraiata",
+       "serie": 2,
+       "reps": "15-25/lato",
+       "rir": "0-2",
+       "recupero": "60-90 s",
+       "riferimento": "Elastico + 5 kg attuali",
+       "tecnica": "Bacino fermo, niente slanci.",
+       "carico": "kg"
+      },
+      {
+       "id": "crunch",
+       "nome": "Weighted crunch",
+       "serie": 3,
+       "reps": "10-15",
+       "rir": "1-2",
+       "recupero": "60-90 s",
+       "riferimento": "5 kg come riferimento iniziale",
+       "tecnica": "Manubrio al petto; fletti il tronco senza tirare il collo.",
+       "carico": "kg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mar",
+   "giorno": "Martedì",
+   "nome": "Cardio Zone 2",
+   "durata": "40-60 min",
+   "indicazioni": "Intensità conversazionale; press handstand breve facoltativo solo se fresca.",
+   "attivita": [
+    {
+     "id": "zone2",
+     "nome": "Zone 2"
+    },
+    {
+     "id": "intervalli",
+     "nome": "Intervalli (facoltativi)",
+     "intervalli": true
+    }
+   ]
+  },
+  {
+   "id": "mer",
+   "giorno": "Mercoledì",
+   "nome": "Riposo",
+   "durata": "—",
+   "indicazioni": "Passeggiata/mobilità leggera facoltative."
+  },
+  {
+   "id": "gio",
+   "giorno": "Giovedì",
+   "nome": "Glutei B",
+   "durata": "60-70 min",
+   "indicazioni": "Stimolo complementare: hip thrust più leggero, affondo, B-stance, abduzioni.",
+   "schede": [
+    {
+     "da": 1,
+     "a": 8,
+     "esercizi": [
+      {
+       "id": "hip-thrust-pausa",
+       "nome": "Hip thrust con pausa",
+       "serie": 3,
+       "reps": "10-15",
+       "rir": "1-2",
+       "recupero": "2 min",
+       "riferimento": "45-50 kg da testare, non obbligatorio",
+       "tecnica": "Carico più leggero del lunedì; pausa di 2 s in alto.",
+       "carico": "kg"
+      },
+      {
+       "id": "reverse-lunge",
+       "nome": "Reverse lunge da step",
+       "serie": 2,
+       "reps": "10-12/gamba",
+       "rir": "1-2",
+       "recupero": "2 min",
+       "riferimento": "Da determinare",
+       "tecnica": "Step stabile e basso; aumenta l'escursione solo se controllata e senza dolore.",
+       "carico": "kg"
+      },
+      {
+       "id": "rdl-bstance",
+       "nome": "RDL B-stance",
+       "serie": 2,
+       "reps": "10-12/gamba",
+       "rir": "1-2",
+       "recupero": "90-120 s",
+       "riferimento": "Da determinare; partire leggero",
+       "tecnica": "Piede posteriore come cavalletto; gran parte del carico sulla gamba davanti.",
+       "carico": "kg"
+      },
+      {
+       "id": "abduzioni",
+       "nome": "Abduzioni laterali sdraiata",
+       "serie": 2,
+       "reps": "15-25/lato",
+       "rir": "0-2",
+       "recupero": "60-90 s",
+       "riferimento": "Elastico + 3-5 kg",
+       "tecnica": "Controllo e tensione continua.",
+       "carico": "kg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ven",
+   "giorno": "Venerdì",
+   "nome": "Schiena + core",
+   "durata": "60-75 min",
+   "indicazioni": "Settimane 1-4: negative + lat pulldown. Settimane 5-7: trazioni assistite.",
+   "schede": [
+    {
+     "nome": "Settimane 1-4",
+     "da": 1,
+     "a": 4,
+     "esercizi": [
+      {
+       "id": "trazioni-negative",
+       "nome": "Trazioni negative",
+       "serie": 3,
+       "reps": "3",
+       "rir": "tecnica pulita; lascia 1-2 reps tecniche",
+       "recupero": "2 min",
+       "riferimento": "Corpo libero / assistenza per salire",
+       "tecnica": "Parti in alto in sicurezza; discesa controllata 3-5 s. Stop se perdi controllo.",
+       "carico": "nessuno"
+      },
+      {
+       "id": "lat-pulldown",
+       "nome": "Lat pulldown con elastico",
+       "serie": 2,
+       "reps": "10-15",
+       "rir": "1-2",
+       "recupero": "90 s",
+       "riferimento": "Elastico da scegliere",
+       "tecnica": "Ancoraggio alto sicuro; gomiti verso i fianchi, niente inarcamento.",
+       "carico": "testo"
+      },
+      {
+       "id": "bent-over-row",
+       "nome": "Bent over row bilanciere",
+       "serie": 3,
+       "reps": "8-12",
+       "rir": "1-2",
+       "recupero": "2 min",
+       "riferimento": "Carico da calibrare; PDF indicava 25-27 kg",
+       "tecnica": "Presa prona, mani poco oltre spalle; gomiti indietro moderatamente aperti, tira verso basso costole/ombelico.",
+       "carico": "kg"
+      },
+      {
+       "id": "single-arm-row",
+       "nome": "Single arm dumbbell row",
+       "serie": 2,
+       "reps": "10-12/lato",
+       "rir": "1-2",
+       "recupero": "90 s",
+       "riferimento": "12,6 kg attuali; aumentare solo se RIR lo consente",
+       "tecnica": "Presa neutra; gomito vicino al busto e manubrio verso l'anca.",
+       "carico": "kg"
+      },
+      {
+       "id": "pullover",
+       "nome": "Dumbbell pullover",
+       "serie": 2,
+       "reps": "10-15",
+       "rir": "1-2",
+       "recupero": "90 s",
+       "riferimento": "6 kg attuali",
+       "tecnica": "Costole controllate; escursione confortevole per spalle.",
+       "carico": "kg"
+      },
+      {
+       "id": "reverse-fly",
+       "nome": "Reverse fly",
+       "serie": 2,
+       "reps": "12-20",
+       "rir": "1-2",
+       "recupero": "60-90 s",
+       "riferimento": "2 kg attuali",
+       "tecnica": "Carico leggero, gomiti morbidi, niente slancio.",
+       "carico": "kg"
+      },
+      {
+       "id": "y-raises",
+       "nome": "Prone Y raises",
+       "serie": 2,
+       "reps": "12-15",
+       "rir": "2-3",
+       "recupero": "60 s",
+       "riferimento": "Corpo libero",
+       "tecnica": "Movimento piccolo e controllato; non inarcare la zona lombare.",
+       "carico": "nessuno"
+      },
+      {
+       "id": "knee-raises",
+       "nome": "Hanging knee raises",
+       "serie": 3,
+       "reps": "8-12",
+       "rir": "tecnica pulita",
+       "recupero": "60-90 s",
+       "riferimento": "Corpo libero",
+       "tecnica": "Bacino in retroversione, niente oscillazione; regredisci se serve.",
+       "carico": "nessuno"
+      }
+     ]
+    },
+    {
+     "nome": "Settimane 5-7",
+     "da": 5,
+     "a": 8,
+     "esercizi": [
+      {
+       "id": "trazioni-assistite",
+       "nome": "Trazioni assistite con elastico",
+       "serie": 3,
+       "reps": "4-8",
+       "rir": "1-2 tecniche",
+       "recupero": "2 min",
+       "riferimento": "Elastico che consenta ROM controllato",
+       "tecnica": "Sostituiscono negative e lat pulldown; evita slanci.",
+       "carico": "testo"
+      },
+      {
+       "id": "bent-over-row",
+       "nome": "Bent over row bilanciere",
+       "serie": 3,
+       "reps": "8-12",
+       "rir": "1-2",
+       "recupero": "2 min",
+       "riferimento": "Carico da calibrare",
+       "tecnica": "Presa prona; traiettoria verso basso costole/ombelico.",
+       "carico": "kg"
+      },
+      {
+       "id": "single-arm-row",
+       "nome": "Single arm dumbbell row",
+       "serie": 2,
+       "reps": "10-12/lato",
+       "rir": "1-2",
+       "recupero": "90 s",
+       "riferimento": "12,6 kg attuali",
+       "tecnica": "Presa neutra; gomito vicino al busto, tira verso anca.",
+       "carico": "kg"
+      },
+      {
+       "id": "pullover",
+       "nome": "Dumbbell pullover",
+       "serie": 2,
+       "reps": "10-15",
+       "rir": "1-2",
+       "recupero": "90 s",
+       "riferimento": "6 kg attuali",
+       "tecnica": "Costole controllate.",
+       "carico": "kg"
+      },
+      {
+       "id": "reverse-fly",
+       "nome": "Reverse fly",
+       "serie": 2,
+       "reps": "12-20",
+       "rir": "1-2",
+       "recupero": "60-90 s",
+       "riferimento": "2 kg attuali",
+       "tecnica": "Controllo, senza slancio.",
+       "carico": "kg"
+      },
+      {
+       "id": "y-raises",
+       "nome": "Prone Y raises",
+       "serie": 2,
+       "reps": "12-15",
+       "rir": "2-3",
+       "recupero": "60 s",
+       "riferimento": "Corpo libero",
+       "tecnica": "Movimento controllato.",
+       "carico": "nessuno"
+      },
+      {
+       "id": "knee-raises",
+       "nome": "Hanging knee raises",
+       "serie": 3,
+       "reps": "8-12",
+       "rir": "tecnica pulita",
+       "recupero": "60-90 s",
+       "riferimento": "Corpo libero",
+       "tecnica": "Bacino in retroversione, niente oscillazione.",
+       "carico": "nessuno"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sab",
+   "giorno": "Sabato",
+   "nome": "Press handstand + Pilates",
+   "durata": "10-15 + 30 min",
+   "indicazioni": "Tecnica quando sei fresca; interrompi prima che la qualità cali.",
+   "attivita": [
+    {
+     "id": "press-handstand",
+     "nome": "Press handstand"
+    },
+    {
+     "id": "pilates",
+     "nome": "Pilates"
+    }
+   ]
+  },
+  {
+   "id": "dom",
+   "giorno": "Domenica",
+   "nome": "Riposo",
+   "durata": "—",
+   "indicazioni": "Recupero."
+  }
+ ],
+ "fasi": [
+  {
+   "nome": "Adattamento",
+   "da": 1,
+   "a": 2,
+   "obiettivo": "Trova carichi che consentano il range con 1-3 RIR; tecnica stabile.",
+   "trazioni": "Negative controllate + lat pulldown elastico.",
+   "intervalli": "Se inseriti: 4 × 2 min forte / 2 min facile, solo se recupero buono.",
+   "indicazioni": "Non inseguire i carichi iniziali del PDF: calibra sul tuo RIR reale."
+  },
+  {
+   "nome": "Progressione",
+   "da": 3,
+   "a": 4,
+   "obiettivo": "Aumenta gradualmente ripetizioni a parità di carico.",
+   "trazioni": "Negative + lat pulldown.",
+   "intervalli": "4 × 3 min forte / 3 min facile, facoltativi.",
+   "indicazioni": "Aumenta il peso solo quando tutte le serie raggiungono il limite alto con RIR previsto."
+  },
+  {
+   "nome": "Consolidamento",
+   "da": 5,
+   "a": 7,
+   "obiettivo": "Continua la doppia progressione; valuta recupero e prestazioni.",
+   "trazioni": "Passa alle trazioni assistite 3 × 4-8 se controllate; altrimenti continua la progressione precedente.",
+   "intervalli": "4 × 4 min forte / 3 min facile, solo se appropriato; non obbligatorio.",
+   "indicazioni": "Gli intervalli sostituiscono la Zone 2 quella settimana; evita di aggiungerli se le gambe sono affaticate."
+  },
+  {
+   "nome": "Deload",
+   "da": 8,
+   "a": 8,
+   "obiettivo": "Circa metà delle serie; RIR 3-4; nessun cedimento.",
+   "trazioni": "Tecnica leggera, niente prove massimali.",
+   "intervalli": "Niente intervalli intensi.",
+   "indicazioni": "Riprendi il ciclo valutando carichi, recupero e progressi.",
+   "scarico": true,
+   "rir": "3-4"
+  }
+ ],
+ "note": [
+  {
+   "titolo": "Riscaldamento",
+   "testo": "5-8 min + 1-2 serie leggere del primo esercizio. Le serie di attivazione non contano come serie allenanti."
+  },
+  {
+   "titolo": "Progressione",
+   "testo": "Doppia progressione. Raggiungi il limite alto in tutte le serie con RIR previsto. Poi aumenta il minimo carico disponibile. Se perdi tecnica o scendi sotto il RIR target, mantieni/riduci il carico."
+  },
+  {
+   "titolo": "Settimana 8",
+   "testo": "Deload. Circa metà delle serie. RIR 3-4. Carico invariato o leggermente ridotto. Niente intervalli intensi; sedute facili, nessun cedimento."
+  },
+  {
+   "titolo": "Cedimento",
+   "testo": "Da evitare di routine. Non serve arrivare a 0 RIR in ogni serie. Se il recupero cala, riduci prima accessori/serie, non aggiungere volume."
+  },
+  {
+   "titolo": "Sicurezza",
+   "testo": "Controlla che step, supporto per hip thrust e ancoraggio dell'elastico siano stabili. Interrompi un esercizio in caso di dolore acuto, capogiri o perdita di controllo. Le frequenze cardiache sono individuali: usa anche il test della conversazione per la Zone 2."
+  }
+ ]
+}
